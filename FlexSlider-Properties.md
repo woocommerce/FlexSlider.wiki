@@ -95,3 +95,30 @@ $(".flexslider").flexslider({
 
 **Default:** `0` <br/>
 **Accepts:** `Number`
+
+##slideshow
+`slideshow` allows the slider to have automatic animation. The slideshow will start automatically when enabled, and can be controlled in a number of ways. Usability properties (`pauseOnAction` and `pauseOnHover`), the callback API (`slider.pause()` or `slider.play`), and the `pausePlay` element give you the ability to interact with the slideshow interval.
+
+**Default:** `true` <br/>
+**Accepts:** `Boolean`
+
+##slideshowSpeed
+`slideshowSpeed` sets the amount of time between each slideshow interval, in milliseconds.
+
+**Default:** `7000` <br/>
+**Accepts** `Number`
+
+##animationSpeed
+`animationSpeed` sets the duration in which animations will happen, in milliseconds.
+
+**Defaults:** `600` <br/>
+**Accepts:** `Number`
+
+**Tip:** If you're using a particularly slow animation speed (`> 700`), consider using a faster speed for touch enabled devices. This will offer a smoother experience to users, feeling more like native swiping.
+
+```js
+$(".flexslider").flexslider({
+  animation: "slide",
+  animationSpeed: Modernizr.touch ? 400 : 1000
+});
+```
