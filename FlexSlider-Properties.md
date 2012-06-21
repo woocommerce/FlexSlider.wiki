@@ -358,3 +358,55 @@ $(".flexslider").flexslider({
   animationSpeed: Modernizr.touch ? 400 : 1000
 });
 ```
+
+##initDelay
+`initDelay` sets an initial delay of the slider initialization, in milliseconds.
+
+**Defaults:** `0` <br/>
+**Accepts:** `Number`
+
+
+##randomize
+`randomize` will shuffle the order of slides during the slider initialization.
+
+**Defaults:** `false` <br/>
+**Accepts:** `Boolean`
+
+
+##pauseOnAction
+`pauseOnAction` is the first usability feature for automatic slideshow control. This will pause the slider upon use of any of the slider controls. *This is my preferred usability feature.*
+
+**Defaults:** `true` <br/>
+**Accepts:** `Boolean`
+
+
+##pauseOnHover
+`pauseOnHover` is the second usability feature for automatic slideshow control. This will pause the slideshow when hovering over the slider, and then resume when exiting.
+
+**Defaults:** `false` <br/>
+**Accepts:** `Boolean`
+
+**Note:** Using the `pausePlay` element will set an internal property called `slider.manualPause`, keeping the slider paused while hovering out of the slider. You can also set `slider.manualPause` via the callback API.
+
+
+##useCSS
+`useCSS` will determine whether the slider should utilize CSS transitions if they are available.
+
+**Defaults:** `true` <br/>
+**Accepts:** `Boolean`
+
+**Note:** Setting this property to false is most applicable when forcing the use of the `easing` property or using video within your slider.
+
+
+##touch
+`touch` will enable the slider with touch-swipe functionality.
+
+**Defaults:** `true` <br/>
+**Accepts:** `Boolean`
+
+
+##video
+`video` is a pure convenience property, performing the same exact function as `useCSS`. Translate3D has well-known issues with video elements, so this will disable the use of CSS transitions and defer to jQuery transitions.
+
+**Defaults:** `false` <br/>
+**Accepts:** `Boolean`
