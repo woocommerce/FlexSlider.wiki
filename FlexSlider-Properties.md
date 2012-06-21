@@ -410,3 +410,29 @@ $(".flexslider").flexslider({
 
 **Defaults:** `false` <br/>
 **Accepts:** `Boolean`
+
+
+##controlNav
+`controlNav` will create a set of dynamic paging elements to navigate the slides. Passing `controlNav` a value of `"thumbnails"` will dynamically generate images within the navigation items.
+
+**Defaults:** `true` <br/>
+**Accepts:** `Boolean` or `"thumbnails"`
+
+**Thumbnails:**
+
+```html
+<!-- Example markup for using the thumbnails pattern -->
+<div class="flexslider">
+  <ul class="slides">
+    <li data-thumb="image/path.jpg">
+      <!-- slide content -->
+    </li>
+    <li data-thumb="image/path.jpg">
+      <!-- slide content -->
+    </li>
+    <li data-thumb="image/path.jpg">
+      <!-- slide content -->
+    </li>
+  </ul>
+</div>
+```
