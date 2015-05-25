@@ -112,6 +112,11 @@ FlexSlider hosts many features, and there's a chance you'll find yourself needin
       <td><code>Boolean</code> Create navigation for paging control of each slide.</td>
     </tr>
     <tr>
+      <th scope="row"><code>customDirectionNav</code></th>
+      <td><code>""</code></td>
+      <td><code>jQuery Object/Selector</code> Container the custom navigation markup works with.</td>
+    </tr>
+    <tr>
       <th scope="row"><code>directionNav</code></th>
       <td><code>true</code></td>
       <td><code>Boolean</code> Create previous/next arrow navigation.</td>
