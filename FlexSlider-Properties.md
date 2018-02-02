@@ -284,7 +284,7 @@ $(".slider").flexslider({
 </div>
 ```
 
-##animation
+## animation
 `animation` will determine the animation type of the slider. Right now, there are only two types of animations, fade and slide.
 
 **Default:** `"fade"`<br/>
@@ -298,7 +298,7 @@ $(".flexslider").flexslider({
 });
 ```
 
-##easing
+## easing
 `easing` allows support for jQuery easing! Default options provided by jQuery are `"swing"` and `"linear"` but more can be used by included the [jQuery Easing plugin](http://gsgd.co.uk/sandbox/jquery/easing/). *If you chose a non-existent easing method, the slider will break.*
 
 **Default:** `"swing"`<br/>
@@ -308,7 +308,7 @@ $(".flexslider").flexslider({
 
 *Optional Download: [jQuery Easing Plugin](http://gsgd.co.uk/sandbox/jquery/easing/)*
 
-##direction
+## direction
 `direction` will determine the sliding direction of the slider. Currently, the slider can slide `"horizontal"` and `"vertical"`. *This property has no effect on fading sliders.*
 
 **Default:** `"horizontal"`<br/>
@@ -316,13 +316,13 @@ $(".flexslider").flexslider({
 
 **Note:** The vertical slide animation does not enjoy the same organic sizing as the horizontal animation, and the slides must be equal height. If you have slides of varying height while using the vertical direction, your slides will space incorrectly.
 
-##reverse
+## reverse
 `reverse` is a boolean property that will determine if the slider animates left to right (normal), or right to left (reverse). This property works for both sliding directions and has no effect on fading sliders.
 
 **Default:** `false` <br/>
 **Accepts:** `Boolean`
 
-##animationLoop
+## animationLoop
 `animationLoop` will allow sliders to have a seamless infinite loop. If `false`, `directionNav` elements will receive `.flex-disable` classes at either end. Carousel sliders with `animationLoop` active do not have a seamless infinite loop, but will still jump to either end.
 
 **Default:** `true` <br/>
@@ -330,31 +330,31 @@ $(".flexslider").flexslider({
 
 **Note:** When `animationLoop` is active, you'll notice the slider prevents actions while the slider is animating at either end. This is due to the clones requiring that the slider finishes its animation before safely proceeding.
 
-##smoothHeight
+## smoothHeight
 `smoothHeight` allows for smooth height transitions between slides of varying height. This property currently works for the fade and horizontal slide animation. The property has no effect on *horizontal sliding carousels*, however.
 
 **Default:** `false` <br/>
 **Accepts:** `Boolean`
 
-##startAt
+## startAt
 `startAt` will determine the slide that the slider starts on. The value is set in array notation, so `0` is the first slide.
 
 **Default:** `0` <br/>
 **Accepts:** `Number`
 
-##slideshow
+## slideshow
 `slideshow` allows the slider to have automatic animation. The slideshow will start automatically when enabled, and can be controlled in a number of ways. Usability properties (`pauseOnAction` and `pauseOnHover`), the callback API (`slider.pause()` or `slider.play`), and the `pausePlay` element give you the ability to interact with the slideshow interval.
 
 **Default:** `true` <br/>
 **Accepts:** `Boolean`
 
-##slideshowSpeed
+## slideshowSpeed
 `slideshowSpeed` sets the amount of time between each slideshow interval, in milliseconds.
 
 **Default:** `7000` <br/>
 **Accepts** `Number`
 
-##animationSpeed
+## animationSpeed
 `animationSpeed` sets the duration in which animations will happen, in milliseconds.
 
 **Defaults:** `600` <br/>
@@ -369,28 +369,28 @@ $(".flexslider").flexslider({
 });
 ```
 
-##initDelay
+## initDelay
 `initDelay` sets an initial delay of the slider initialization, in milliseconds.
 
 **Defaults:** `0` <br/>
 **Accepts:** `Number`
 
 
-##randomize
+## randomize
 `randomize` will shuffle the order of slides during the slider initialization.
 
 **Defaults:** `false` <br/>
 **Accepts:** `Boolean`
 
 
-##pauseOnAction
+## pauseOnAction
 `pauseOnAction` is the first usability feature for automatic slideshow control. This will pause the slider upon use of any of the slider controls. *This is my preferred usability feature.*
 
 **Defaults:** `true` <br/>
 **Accepts:** `Boolean`
 
 
-##pauseOnHover
+## pauseOnHover
 `pauseOnHover` is the second usability feature for automatic slideshow control. This will pause the slideshow when hovering over the slider, and then resume when exiting.
 
 **Defaults:** `false` <br/>
@@ -399,7 +399,7 @@ $(".flexslider").flexslider({
 **Note:** Using the `pausePlay` element will set an internal property called `slider.manualPause`, keeping the slider paused while hovering out of the slider. You can also set `slider.manualPause` via the callback API.
 
 
-##useCSS
+## useCSS
 `useCSS` will determine whether the slider should utilize CSS transitions if they are available.
 
 **Defaults:** `true` <br/>
@@ -408,21 +408,21 @@ $(".flexslider").flexslider({
 **Note:** Setting this property to false is most applicable when forcing the use of the `easing` property or using video within your slider.
 
 
-##touch
+## touch
 `touch` will enable the slider with touch-swipe functionality.
 
 **Defaults:** `true` <br/>
 **Accepts:** `Boolean`
 
 
-##video
+## video
 `video` is a pure convenience property, performing the same exact function as `useCSS`. Translate3D has well-known issues with video elements, so this will disable the use of CSS transitions and defer to jQuery transitions.
 
 **Defaults:** `false` <br/>
 **Accepts:** `Boolean`
 
 
-##controlNav
+## controlNav
 `controlNav` will create a set of dynamic paging elements to navigate the slides. Passing `controlNav` a value of `"thumbnails"` will dynamically generate images within the navigation items.
 
 **Defaults:** `true` <br/>
@@ -448,7 +448,7 @@ $(".flexslider").flexslider({
 ```
 
 
-##rtl
+## rtl
 `rtl` adds RTL functionality in the slider.
 
 **Defaults:** `false` <br/>
