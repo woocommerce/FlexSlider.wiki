@@ -447,6 +447,7 @@ $(".flexslider").flexslider({
 </div>
 ```
 
+
 ##rtl
 `rtl` adds RTL functionality in the slider.
 
