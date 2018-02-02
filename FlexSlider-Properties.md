@@ -236,6 +236,11 @@ FlexSlider hosts many features, and there's a chance you'll find yourself needin
       <td><code>empty</code></td>
       <td><code>Function</code> Fires after a slide is removed.</td>
     </tr>
+    <tr>
+      <th scope="row"><code>rtl</code></th>
+      <td><code>false</code></td>
+      <td><code>Boolean</code> Supports RTL functionality in the slider.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -428,6 +433,31 @@ $(".flexslider").flexslider({
 ```html
 <!-- Example markup for using the thumbnails pattern -->
 <div class="flexslider">
+  <ul class="slides">
+    <li data-thumb="image/path.jpg">
+      <!-- slide content -->
+    </li>
+    <li data-thumb="image/path.jpg">
+      <!-- slide content -->
+    </li>
+    <li data-thumb="image/path.jpg">
+      <!-- slide content -->
+    </li>
+  </ul>
+</div>
+```
+
+##rtl
+`rtl` adds RTL functionality in the slider.
+
+**Defaults:** `false` <br/>
+**Accepts:** `Boolean`
+
+**Markup changes:**
+
+```html
+<!-- Example markup adding direction style attribute -->
+<div class="flexslider" style="direction:rtl>
   <ul class="slides">
     <li data-thumb="image/path.jpg">
       <!-- slide content -->
