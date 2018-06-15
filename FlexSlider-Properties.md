@@ -241,6 +241,11 @@ FlexSlider hosts many features, and there's a chance you'll find yourself needin
       <td><code>false</code></td>
       <td><code>Boolean</code> Supports RTL functionality in the slider.</td>
     </tr>
+    <tr>
+      <th scope="row"><code>isFirefox</code></th>
+      <td><code>false</code></td>
+      <td><code>Boolean</code> Test for if Firefox browser is in use.</td>
+    </tr>
   </tbody>
 </table>
 
