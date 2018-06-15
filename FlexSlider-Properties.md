@@ -472,3 +472,10 @@ $(".flexslider").flexslider({
   </ul>
 </div>
 ```
+
+
+## isFirefox
+`isFirefox` checks if the Firefox browser is being used. Since v56 there were some changes in FF that affects the fade and RTL transitions. This handles that.
+
+**Defaults:** `false` <br/>
+**Accepts:** `Boolean`
